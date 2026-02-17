@@ -1,0 +1,24 @@
+{
+  "name": "@openclaw/asana-mcp-server",
+  "version": "1.0.0",
+  "description": "Asana MCP server with OAuth 2.0 PKCE authentication",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "asana-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --loader ts-node/esm src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8",
+    "keytar": "^7.9.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  }
+}
